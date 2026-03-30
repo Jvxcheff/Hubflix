@@ -1,0 +1,53 @@
+<!DOCTYPE html> <!-- Declaração do tipo de documento HTML5 -->
+<html lang="pt-BR"> <!-- Idioma da página: português brasileiro -->
+<head>
+    <meta charset="UTF-8"> <!-- Codificação de caracteres UTF-8 -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Configuração para dispositivos móveis -->
+    <title>HubFlix</title> <!-- Título da página -->
+    <link rel="stylesheet" href="style.css"> <!-- Link para o arquivo CSS -->
+</head>
+<body> <!-- Corpo da página -->
+    <header> <!-- Cabeçalho da página -->
+        <h1>HubFlix</h1> <!-- Título principal -->        <button id="theme-toggle" aria-label="Alternar entre modo escuro e claro">🌙</button> <!-- Botão para alternar tema -->        <p>Escolha seu perfil para continuar</p> <!-- Subtítulo -->
+    </header>
+    <main> <!-- Conteúdo principal -->
+        <section aria-labelledby="profiles-title"> <!-- Seção acessível com label -->
+            <h2 id="profiles-title">Quem está assistindo?</h2> <!-- Título da seção -->
+            <nav class="profiles"> <!-- Navegação para perfis -->
+                <ul> <!-- Lista não ordenada de perfis -->
+                    <li> <!-- Item da lista para o primeiro perfil -->
+                        <a href="catalogo/catalogo.html" class="profile"> <!-- Link do perfil -->
+                            <figure> <!-- Figura com imagem e legenda -->
+                                <img src="assets/Perfil 1.jpg" alt="Retrato ilustrado de um jovem sorridente com visual artístico, usando gorro, óculos redondos e jaqueta jeans em um ambiente criativo."> <!-- Imagem do perfil -->
+                                <figcaption>João Victor</figcaption> <!-- Nome do perfil -->
+                            </figure>
+                        </a>
+                    </li>
+                    <li> <!-- Item da lista para o segundo perfil -->
+                        <a href="catalogo/catalogo.html" class="profile"> <!-- Link do perfil -->
+                            <figure> <!-- Figura com imagem e legenda -->
+                                <img src="assets/Perfil 2.jpg" alt="Retrato ilustrado de uma jovem sorridente com visual artístico, usando gorro, óculos redondos e blusa listrada em um ambiente criativo."> <!-- Imagem do perfil -->
+                                <figcaption>Jacylane</figcaption> <!-- Nome do perfil -->
+                            </figure>
+                        </a>
+                    </li>
+                    <li> <!-- Item da lista para o terceiro perfil -->
+                        <a href="catalogo/catalogo.html" class="profile"> <!-- Link do perfil -->
+                            <figure> <!-- Figura com imagem e legenda -->
+                                <img src="assets/Perfil 3.jpg" alt="Poderoso chefinho."> <!-- Imagem do perfil -->
+                                <figcaption>Kids</figcaption> <!-- Nome do perfil -->
+                            </figure>
+                        </a>
+                    </li>
+                </ul> <!-- Fim da lista -->
+            </nav> <!-- Fim da navegação -->
+        </section> <!-- Fim da seção -->
+    </main> <!-- Fim do conteúdo principal -->
+    <footer> <!-- Rodapé da página -->
+        <small>©Copyright - João Victor</small> <!-- Texto de copyright -->
+        <div class="footer-medium">Desenvolvedor front-end | Transformando ideias em experiências digitais</div> <!-- Descrição profissional -->
+        </div>
+    </footer> <!-- Fim do rodapé -->
+    <script src="script.js"></script> <!-- Script para funcionalidade de tema -->
+</body> <!-- Fim do corpo -->
+</html> <!-- Fim do documento HTML -->

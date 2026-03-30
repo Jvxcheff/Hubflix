@@ -1,0 +1,272 @@
+/* Reset básico - Remove margens e paddings padrão de todos os elementos para consistência */
+* {
+    margin: 03px;
+    padding: 03px;
+    box-sizing: border-box; /* Inclui padding e border na largura/altura total */
+}
+
+/* Corpo da página - Define o layout geral da página */
+body {
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; /* Fonte similar à Netflix */
+    background-color: #000000; /* Fundo preto */
+    color: #e7e2e2; /* Cor do texto padrão */
+    display: flex; /* Usa Flexbox para layout */
+    flex-direction: column; /* Itens empilhados verticalmente */
+    min-height: 100vh; /* Altura mínima da viewport */
+    justify-content: center; /* Centraliza verticalmente */
+    align-items: center; /* Centraliza horizontalmente */
+    padding: 20px; /* Espaçamento interno */    transition: background-color 0.3s ease, color 0.3s ease; /* Transição suave para mudança de tema */
+}
+
+/* Modo claro */
+body.light-mode {
+    background-color: #ffffff; /* Fundo branco */
+    color: #333333; /* Texto escuro */
+}
+
+body.light-mode header h1 {
+    color: #e50914; /* Vermelho Netflix no light mode */
+}
+
+body.light-mode header p,
+body.light-mode section h2 {
+    color: #333333; /* Texto escuro */
+}
+
+body.light-mode figcaption {
+    color: #555555; /* Texto cinza escuro */
+}
+
+body.light-mode footer small {
+    color: #666666; /* Texto cinza */
+}
+
+body.light-mode .footer-medium {
+    color: #007bff; /* Azul para destaque */}
+
+/* Header - Seção do cabeçalho da página */
+header {
+    text-align: center; /* Texto centralizado */
+    margin-bottom: 40px; /* Espaço abaixo reduzido */
+    
+}
+
+header h1 {
+    font-size: 3rem; /* Tamanho grande para o título principal */
+    color: #d41313; /* Vermelho Netflix */
+    font-weight: bold; /* Negrito */
+    margin-bottom: 20px; /* Espaço abaixo reduzido */
+}
+
+#theme-toggle {
+    position: absolute; /* Posiciona no canto superior direito */
+    top: 20px;
+    right: 20px;
+    background: none; /* Sem fundo */
+    border: none; /* Sem borda */
+    font-size: 1.5rem; /* Tamanho do ícone */
+    cursor: pointer; /* Cursor de ponteiro */
+    color: #ffffff; /* Cor branca no dark mode */
+    transition: color 0.3s ease; /* Transição suave */
+}
+
+body.light-mode #theme-toggle {
+    color: #333333; /* Cor escura no light mode */
+}
+
+header p {
+    font-size: 1.2rem; /* Tamanho médio para subtítulo */
+    color: #ffffff; /* Branco */
+}
+
+/* Main - Conteúdo principal da página */
+main {
+    flex: 2; /* Ocupa espaço flexível */
+    display: flex; /* Flexbox para centralizar */
+    justify-content: center; /* Centraliza horizontalmente */
+    align-items: center; /* Centraliza verticalmente */
+}
+
+section {
+    text-align: center; /* Texto centralizado na seção */
+}
+
+section h2 {
+    font-size: 2rem; /* Tamanho do título da seção */
+    margin-bottom: 30px; /* Espaço abaixo */
+    color: #ffffff; /* Branco */
+}
+
+/* Perfis - Estilos para a lista de perfis de usuário */
+.profiles ul {
+    display: flex; /* Layout flexível para alinhar perfis */
+    gap: 20px; /* Espaço entre perfis */
+    justify-content: center; /* Centraliza os perfis */
+    align-items: center; /* Alinha verticalmente */
+    flex-direction: row; /* Perfis lado a lado */
+    flex-wrap: wrap; /* Quebra linha se necessário */
+    list-style: none; /* Remove marcadores da lista */
+    padding: 0; /* Remove padding padrão */
+    margin: 0; /* Remove margem padrão */
+}
+
+.profiles li {
+    list-style: none; /* Garante sem marcadores */
+}
+
+/* Perfil individual - Estilos para cada link de perfil */
+.profile {
+    text-decoration: none; /* Remove sublinhado */
+    color: inherit; /* Herda cor do pai */
+    display: flex; /* Flex para imagem e texto */
+    flex-direction: column; /* Empilha verticalmente */
+    align-items: center; /* Centraliza conteúdo */
+    transition: transform 0.6s ease-out; /* Animação suave no hover */
+}
+
+.profile:hover {
+    transform: scale(1.05); /* Aumenta ligeiramente no hover */
+}
+
+figure {
+    margin: 0; /* Remove margem da figura */
+}
+
+img:hover {
+    border-color: #e6dbdb; /* Muda cor da borda no hover */
+}
+
+img {
+    width: 120px; /* Largura da imagem */
+    height: 120px; /* Altura da imagem */
+    border-radius: 40%; /* Bordas arredondadas */
+    object-fit: cover; /* Ajusta imagem sem distorcer */
+    border: 3px solid #333; /* Borda cinza */
+    transition: border-color 0.3s ease; /* Transição suave */
+}
+
+img:hover {
+    border-color: 1px solid #dddbdd; /* Borda clara no hover */
+    color: #eae4eb; /* Cor do texto, se aplicável */
+}
+
+figcaption {
+    margin-top: 10px; /* Espaço acima do nome */
+    font-size: 1.1rem; /* Tamanho do texto */
+    color: #ebebeb; /* Cinza claro */
+}
+
+/* Footer - Rodapé da página */
+footer {
+    text-align: center; /* Centraliza texto */
+    margin-top: 40px; /* Espaço acima */
+}
+
+footer small {
+    color: #ff0000; /* Vermelho escuro */
+    font-size: 0.9rem; /* Tamanho pequeno */
+}
+
+.footer-medium {
+    color: #ff0000; /* Laranja */
+    font-size: 0.9rem; /* Mesmo tamanho */
+    margin-top: 8px; /* Espaço acima */
+}
+
+.footer-social a {
+    margin-top: 10px; /* Espaço para links sociais */
+    color: red; /* Vermelho */
+}
+
+/* Responsividade - Ajustes para diferentes tamanhos de tela */
+
+/* Tablets e telas médias */
+@media (max-width: 1024px) {
+    header h1 {
+        font-size: 2.5rem; /* Título menor */
+    }
+
+    section h2 {
+        font-size: 1.8rem; /* Subtítulo menor */
+    }
+
+    .profiles ul {
+        gap: 16px; /* Gap menor */
+    }
+
+    .profile {
+        transform: none; /* Remove transformação */
+    }
+
+    img {
+        width: 110px; /* Imagem menor */
+        height: 110px;
+    }
+}
+
+/* Tablets pequenos e celulares grandes */
+@media (max-width: 768px) {
+    body {
+        padding: 16px; /* Padding menor */
+        justify-content: flex-start; /* Alinha ao topo */
+    }
+
+    header h1 {
+        font-size: 2rem; /* Título ainda menor */
+    }
+
+    header p,
+    section h2 {
+        font-size: 1.1rem; /* Textos menores */
+    }
+
+    .profiles ul {
+        gap: 14px; /* Gap ainda menor */
+        justify-content: center; /* Centraliza */
+    }
+
+    .profile {
+        width: 120px; /* Largura fixa */
+        margin-bottom: 10px; /* Margem abaixo */
+    }
+
+    img {
+        width: 100px; /* Imagem menor */
+        height: 100px;/* Altura menor */
+    }
+}
+
+/* Celulares pequenos */
+@media (max-width: 480px) {
+    header h1 {
+        font-size: 1.6rem; /* Título pequeno */
+    }
+
+    header p {
+        font-size: 1rem; /* Texto pequeno */
+    }
+
+    .profiles ul {
+        display: grid; /* Usa grid para 2 colunas */
+        grid-template-columns: repeat(2, 1fr); /* 2 colunas iguais */
+        gap: 12px; /* Espaço entre itens */
+        justify-items: center; /* Centraliza itens horizontalmente na célula */
+        align-items: center; /* Centraliza verticalmente */
+    }
+
+    .profile {
+        width: 100%; /* Largura total da célula */
+        max-width: 180px; /* Máximo */
+        margin-bottom: 0; /* Remove margem extra */
+    }
+
+    img {
+        width: 90px; /* Imagem pequena */
+        height: 90px;
+    }
+
+    footer small,
+    .footer-medium {
+        font-size: 0.85rem; /* Texto muito pequeno */
+    }
+}
